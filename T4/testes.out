@@ -1,0 +1,22 @@
+Rede: 192.168.10.0
+Broadcast: 192.168.10.255
+Hosts: de 192.168.10.1 a 192.168.10.254
+Rede: 10.0.0.64
+Broadcast: 10.0.0.127
+Hosts: de 10.0.0.65 a 10.0.0.126
+Rede: 172.16.5.12
+Broadcast: 172.16.5.15
+Hosts: de 172.16.5.13 a 172.16.5.14
+Rede: 200.100.0.0
+Broadcast: 200.100.255.255
+Hosts: de 200.100.0.1 a 200.100.255.254
+Rede: 143.107.32.0
+Broadcast: 143.107.63.255
+Hosts: de 143.107.32.1 a 143.107.63.254
+Rede: 50.0.0.0
+Broadcast: 50.255.255.255
+Hosts: de 50.0.0.1 a 50.255.255.254
+Ip invalido
+Ip invalido
+Ip invalido
+Ip invalido
